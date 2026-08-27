@@ -68,7 +68,7 @@ func (m Member[E, T]) MarshalText() ([]byte, error) {
 	if _, ok := e.byValue[m.value]; !ok {
 		return nil, notMember[E](m.value)
 	}
-	return []byte(fmt.Sprint(m.value)), nil
+	return fmt.Append(nil, m.value), nil
 }
 
 // UnmarshalText implements encoding.TextUnmarshaler. The input must be the

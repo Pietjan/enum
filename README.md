@@ -1,8 +1,7 @@
 # enum
 
 Type-safe enums for Go that work front to back. Inspired by
-[orsinium-labs/enum](https://github.com/orsinium-labs/enum), rebuilt for
-modern Go: members are plain comparable values (`==`, `switch`, map keys)
+[orsinium-labs/enum](https://github.com/orsinium-labs/enum), members are plain comparable values (`==`, `switch`, map keys)
 that also implement `fmt.Stringer`, `encoding.TextMarshaler` /
 `TextUnmarshaler` and `database/sql`'s `sql.Scanner` / `driver.Valuer` —
 so one enum type flows from the database through your domain layer out to
